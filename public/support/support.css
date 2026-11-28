@@ -1,0 +1,27 @@
+.support-shell { max-width: 960px; padding-block: 28px 40px; }
+.support-hero { padding: clamp(22px, 5vw, 43px); border: 1px solid #383967; border-radius: 19px; color: var(--white); background: radial-gradient(ellipse at 100% 0%, #453469, transparent 68%), var(--navy); }
+.support-hero h1 { margin-block: 13px 8px; color: var(--violet-light); font: 700 clamp(35px, 6vw, 58px)/1.05 var(--display); letter-spacing: -.05em; }
+.support-hero p { max-width: 48ch; color: #e1e5f6; line-height: 1.55; }
+.support-layout { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 1fr); gap: 16px; align-items: start; margin-top: 16px; }
+.support-heading { display: flex; justify-content: space-between; align-items: start; gap: 12px; margin-bottom: 14px; }
+.support-heading p, .support-notes p, .chat-privacy { margin-top: 6px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.transcript { display: flex; flex-direction: column; gap: 12px; max-height: 390px; overflow: auto; padding: 14px; border: 1px solid var(--line); border-radius: 11px; background: var(--paper); }
+.message { align-self: flex-start; max-width: min(100%, 52ch); padding: 10px 13px; border: 1px solid var(--line); border-radius: 11px 11px 11px 3px; background: var(--white); overflow-wrap: anywhere; }
+.message h3, .urgent-help h3 { color: var(--violet-deep); font: 600 14px var(--display); }
+.message p { margin-top: 3px; font-size: 14px; line-height: 1.5; white-space: pre-wrap; }
+.message-user { align-self: flex-end; border-radius: 11px 11px 3px 11px; background: var(--violet-tint); }
+.message-urgent { border-color: var(--violet); border-left-width: 4px; }
+.support-starters { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.support-starters button { padding: 5px 9px; border: 1px solid var(--line); border-radius: 99px; color: var(--violet-deep); background: var(--white); font-size: 12px; }
+.support-starters button:hover:not(:disabled) { background: var(--violet-tint); }
+.support-composer { margin-block: 6px 9px; }
+.support-composer textarea { min-height: 88px; padding-bottom: 12px; }
+.chat-status { min-height: 1.5em; margin-block: 6px; color: var(--muted); font-size: 13px; }
+.chat-status[data-error] { color: #8c473e; }
+.chat-privacy { font-size: 12px; }
+.urgent-help { margin-top: 14px; padding: 12px; border-radius: 10px; background: var(--violet-tint); }
+.urgent-help a { color: var(--violet-deep); font-weight: 700; }
+
+@media (max-width: 760px) {
+  .support-layout { grid-template-columns: minmax(0, 1fr); }
+}

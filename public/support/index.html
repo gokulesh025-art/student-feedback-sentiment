@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f4fb">
+    <title>Support chat — ClassPulse</title>
+    <link rel="icon" href="/mark.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+    <link rel="stylesheet" href="/support/support.css">
+    <script type="module" src="/support/support.js"></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="/" aria-label="ClassPulse home"><img src="/mark.svg" alt="" width="37" height="37">ClassPulse<span>.</span></a>
+        <a class="header-link" href="/">Feedback analyzer</a>
+      </div>
+    </header>
+    <main class="shell support-shell">
+      <header class="support-hero">
+        <span class="eyebrow"><span></span> AI SUPPORT CHAT</span>
+        <h1>What’s weighing on you?</h1>
+        <p>Talk through what’s hard, whether you want to vent or figure out one small next step.</p>
+      </header>
+      <div class="support-layout">
+        <section class="panel support-panel" aria-labelledby="chat-title">
+          <div class="support-heading">
+            <div><h2 id="chat-title">Check in</h2><p>Share as much or as little as you like.</p></div>
+            <button id="new-chat" class="clear" type="button" disabled>Clear chat</button>
+          </div>
+          <div id="transcript" class="transcript" role="log" aria-label="Conversation" tabindex="0">
+            <article class="message message-assistant" id="welcome">
+              <h3>ClassPulse AI</h3>
+              <p>Hi. What’s been difficult lately? It’s okay to start with just one thing.</p>
+            </article>
+          </div>
+          <div class="support-starters" id="starters" aria-label="Conversation starters">
+            <button type="button" disabled>School feels overwhelming.</button>
+            <button type="button" disabled>I’m having a hard time with a friend.</button>
+            <button type="button" disabled>I just need to vent.</button>
+          </div>
+          <p id="chat-status" class="chat-status" role="status"></p>
+          <form id="support-form" method="post" autocomplete="off">
+            <label for="support-message">Your message</label>
+            <div class="composer support-composer">
+              <textarea id="support-message" maxlength="1500" required disabled aria-describedby="chat-privacy" placeholder="Start wherever feels right…"></textarea>
+            </div>
+            <button class="analyze" type="submit" id="send-message" disabled>Send message <span aria-hidden="true">→</span></button>
+            <p id="chat-privacy" class="chat-privacy">Recent messages are sent to an AI provider for replies. ClassPulse doesn’t save your chat. Leave out names and identifying details.</p>
+          </form>
+          <noscript><p>Enable JavaScript to use the chat. Human help options are listed below.</p></noscript>
+        </section>
+        <aside class="panel support-notes" aria-labelledby="human-help">
+          <h2 id="human-help">Talk to a person</h2>
+          <p>This chat offers general support, not therapy or emergency help. No one monitors it or can respond in person.</p>
+          <p>Consider reaching out to a trusted adult, school counselor, or someone you feel safe talking to.</p>
+          <div class="urgent-help">
+            <h3>Need help now?</h3>
+            <p>If you or someone else is in immediate danger, call your local emergency number (911 in the U.S.).</p>
+            <p>In the U.S., call or text <a href="tel:988">988</a> for crisis support, or <a href="https://988lifeline.org/">visit the 988 Lifeline</a>. Elsewhere, contact your local crisis service.</p>
+          </div>
+        </aside>
+      </div>
+    </main>
+  </body>
+</html>
